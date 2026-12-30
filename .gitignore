@@ -1,0 +1,17 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local editor and OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary outputs and private credentials
+*.log
+*.tmp
+.env

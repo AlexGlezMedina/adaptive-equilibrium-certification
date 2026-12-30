@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and this reproducibility package."
+title: "Adaptive data acquisition for the identification of discrete maps and the certification of their equilibria"
+type: software
+authors:
+  - family-names: "González Medina"
+    given-names: Alexander

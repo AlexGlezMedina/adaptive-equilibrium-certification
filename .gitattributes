@@ -1,0 +1,13 @@
+# Keep supplied data records byte-for-byte intact on all platforms.
+*.csv -text
+*.json -text
+*.pdf binary
+
+# Source and documentation use LF line endings.
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.cff text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+MANIFEST.sha256 text eol=lf
