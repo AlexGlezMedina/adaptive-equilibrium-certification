@@ -1,0 +1,3 @@
+benchmark,queries,pred_bound,certificate_complete,rmse_euclidean
+henon,289,0.1750004768371582,False,0.01605794192493153
+ikeda,1368,0.2996312780305743,False,0.006272118502062155

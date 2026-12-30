@@ -1,0 +1,164 @@
+{
+  "mesh_accounting": {
+    "henon": {
+      "vertices": 365,
+      "triangles": 664,
+      "boundary": 64,
+      "incidences_per_vertex": 5.457534246575342
+    },
+    "ikeda": {
+      "vertices": 1608,
+      "triangles": 3117,
+      "boundary": 97,
+      "incidences_per_vertex": 5.815298507462686
+    }
+  },
+  "nominal_reference": {
+    "henon": {
+      "centres": 401,
+      "fresh_stencils": 108,
+      "stencil_queries": 432,
+      "initial_corners": 4,
+      "distinct_queries": 837
+    },
+    "ikeda": {
+      "centres": 1389,
+      "fresh_stencils": 704,
+      "stencil_queries": 2816,
+      "initial_corners": 4,
+      "distinct_queries": 4209
+    }
+  },
+  "sensitivity": [
+    {
+      "benchmark": "henon",
+      "alpha": 1,
+      "p1_queries": 365,
+      "krawczyk_queries": 837,
+      "p1_pred_bound": 0.1750004768371582,
+      "krawczyk_pred_bound": 0.1754090022417455,
+      "p1_success": true,
+      "krawczyk_success": true,
+      "p1_roots": 2,
+      "krawczyk_roots": 2,
+      "p1_types": "saddle+;saddle-",
+      "krawczyk_types": "saddle_negative;saddle_positive",
+      "reduction_percent": 56.39187574671445,
+      "p1_rmse_euclidean": 0.015669885377618684,
+      "p1_max_level": 7,
+      "p1_elapsed_seconds": 0.7051950770000985,
+      "krawczyk_elapsed_seconds": 0.2548802380001689
+    },
+    {
+      "benchmark": "henon",
+      "alpha": 2,
+      "p1_queries": 1165,
+      "krawczyk_queries": 1941,
+      "p1_pred_bound": 0.0875004768371582,
+      "krawczyk_pred_bound": 0.1755782191252323,
+      "p1_success": true,
+      "krawczyk_success": true,
+      "p1_roots": 2,
+      "krawczyk_roots": 2,
+      "p1_types": "saddle+;saddle-",
+      "krawczyk_types": "saddle_negative;saddle_positive",
+      "reduction_percent": 39.97939206594538,
+      "p1_rmse_euclidean": 0.003972823951942662,
+      "p1_max_level": 8,
+      "p1_elapsed_seconds": 2.611943773999883,
+      "krawczyk_elapsed_seconds": 0.4039100739996684
+    },
+    {
+      "benchmark": "henon",
+      "alpha": 4,
+      "p1_queries": 1240,
+      "krawczyk_queries": 3029,
+      "p1_pred_bound": 0.1750004768371582,
+      "krawczyk_pred_bound": 0.1754090022417455,
+      "p1_success": true,
+      "krawczyk_success": true,
+      "p1_roots": 2,
+      "krawczyk_roots": 2,
+      "p1_types": "saddle+;saddle-",
+      "krawczyk_types": "saddle_negative;saddle_positive",
+      "reduction_percent": 59.06239683063718,
+      "p1_rmse_euclidean": 0.003946587218830757,
+      "p1_max_level": 9,
+      "p1_elapsed_seconds": 3.2631418800001484,
+      "krawczyk_elapsed_seconds": 0.5388084019996313
+    },
+    {
+      "benchmark": "ikeda",
+      "alpha": 1,
+      "p1_queries": 1608,
+      "krawczyk_queries": 4209,
+      "p1_pred_bound": 0.2996312780305743,
+      "krawczyk_pred_bound": 0.2988585928950608,
+      "p1_success": true,
+      "krawczyk_success": true,
+      "p1_roots": 3,
+      "krawczyk_roots": 3,
+      "p1_types": "saddle+;saddle-;sink",
+      "krawczyk_types": "saddle_negative;saddle_positive;sink",
+      "reduction_percent": 61.796151104775475,
+      "p1_rmse_euclidean": 0.006107958584207692,
+      "p1_max_level": 11,
+      "p1_elapsed_seconds": 46.25476354200009,
+      "krawczyk_elapsed_seconds": 7.705755551000038
+    },
+    {
+      "benchmark": "ikeda",
+      "alpha": 2,
+      "p1_queries": 3227,
+      "krawczyk_queries": 7033,
+      "p1_pred_bound": 0.2996610072441399,
+      "krawczyk_pred_bound": 0.2997190421911947,
+      "p1_success": true,
+      "krawczyk_success": true,
+      "p1_roots": 3,
+      "krawczyk_roots": 3,
+      "p1_types": "saddle+;saddle-;sink",
+      "krawczyk_types": "saddle_negative;saddle_positive;sink",
+      "reduction_percent": 54.116308829802364,
+      "p1_rmse_euclidean": 0.0034615694040457936,
+      "p1_max_level": 12,
+      "p1_elapsed_seconds": 104.10717441799989,
+      "krawczyk_elapsed_seconds": 14.319649197000217
+    },
+    {
+      "benchmark": "ikeda",
+      "alpha": 4,
+      "p1_queries": 4828,
+      "krawczyk_queries": 11417,
+      "p1_pred_bound": 0.2997019737958908,
+      "krawczyk_pred_bound": 0.2999713563676588,
+      "p1_success": true,
+      "krawczyk_success": true,
+      "p1_roots": 3,
+      "krawczyk_roots": 3,
+      "p1_types": "saddle+;saddle-;sink",
+      "krawczyk_types": "saddle_negative;saddle_positive;sink",
+      "reduction_percent": 57.71218358588071,
+      "p1_rmse_euclidean": 0.0019736331808984445,
+      "p1_max_level": 13,
+      "p1_elapsed_seconds": 154.9989741710001,
+      "krawczyk_elapsed_seconds": 21.235673804999806
+    }
+  ],
+  "prediction_only": [
+    {
+      "benchmark": "henon",
+      "queries": 289,
+      "pred_bound": 0.1750004768371582,
+      "certificate_complete": false,
+      "rmse_euclidean": 0.01605794192493153
+    },
+    {
+      "benchmark": "ikeda",
+      "queries": 1368,
+      "pred_bound": 0.2996312780305743,
+      "certificate_complete": false,
+      "rmse_euclidean": 0.006272118502062155
+    }
+  ]
+}

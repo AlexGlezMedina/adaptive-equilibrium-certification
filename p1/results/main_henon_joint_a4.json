@@ -1,0 +1,158 @@
+{
+  "benchmark": "H\u00e9non map (a=1.4, b=0.3)",
+  "policy": "joint",
+  "seed": 7,
+  "noise_units": 0,
+  "noise_eta": 4.76837158203125e-07,
+  "pred_tol": 0.3,
+  "max_level": 14,
+  "regularity_factor": "4",
+  "use_persistence": true,
+  "vertices": 1240,
+  "neurons": 1240,
+  "parameters": 2480,
+  "triangles": 2350,
+  "max_level_reached": 9,
+  "pred_bound_max": 0.1750004768371582,
+  "certificate_complete": true,
+  "candidate_triangles": 7,
+  "certified_roots": 2,
+  "clusters": [
+    {
+      "bbox": [
+        0.625,
+        0.640625,
+        0.1796875,
+        0.1953125
+      ],
+      "triangles": 3,
+      "degree": 1,
+      "type": "saddle-",
+      "count": 1,
+      "resolved": true,
+      "stable": false
+    },
+    {
+      "bbox": [
+        -1.140625,
+        -1.125,
+        -0.34375,
+        -0.3359375
+      ],
+      "triangles": 4,
+      "degree": -1,
+      "type": "saddle+",
+      "count": 1,
+      "resolved": true,
+      "stable": false
+    }
+  ],
+  "unresolved_count": 0,
+  "uniform_rmse": 0.003946587218830757,
+  "uniform_p95": 0.005454954118950504,
+  "uniform_max": 0.005468940647509146,
+  "seconds": 3.2631418800001484,
+  "triangle_visits": 11860,
+  "curvature_interval_calls": 3180,
+  "memory_payload_bytes_est": 96080,
+  "history": [
+    {
+      "iteration": 0,
+      "vertices": 4,
+      "triangles": 2,
+      "pred_bound_max": 179.20000047683715,
+      "cert_complete": false,
+      "candidate_triangles": 2,
+      "refinements": 2
+    },
+    {
+      "iteration": 1,
+      "vertices": 9,
+      "triangles": 8,
+      "pred_bound_max": 44.800000476837155,
+      "cert_complete": false,
+      "candidate_triangles": 8,
+      "refinements": 8
+    },
+    {
+      "iteration": 2,
+      "vertices": 25,
+      "triangles": 32,
+      "pred_bound_max": 11.200000476837157,
+      "cert_complete": false,
+      "candidate_triangles": 32,
+      "refinements": 32
+    },
+    {
+      "iteration": 3,
+      "vertices": 81,
+      "triangles": 128,
+      "pred_bound_max": 2.800000476837158,
+      "cert_complete": false,
+      "candidate_triangles": 114,
+      "refinements": 128
+    },
+    {
+      "iteration": 4,
+      "vertices": 289,
+      "triangles": 512,
+      "pred_bound_max": 0.7000004768371582,
+      "cert_complete": false,
+      "candidate_triangles": 105,
+      "refinements": 512
+    },
+    {
+      "iteration": 5,
+      "vertices": 1089,
+      "triangles": 2048,
+      "pred_bound_max": 0.1750004768371582,
+      "cert_complete": false,
+      "candidate_triangles": 38,
+      "refinements": 38
+    },
+    {
+      "iteration": 6,
+      "vertices": 1160,
+      "triangles": 2190,
+      "pred_bound_max": 0.1750004768371582,
+      "cert_complete": false,
+      "candidate_triangles": 21,
+      "refinements": 21
+    },
+    {
+      "iteration": 7,
+      "vertices": 1201,
+      "triangles": 2272,
+      "pred_bound_max": 0.1750004768371582,
+      "cert_complete": false,
+      "candidate_triangles": 11,
+      "refinements": 11
+    },
+    {
+      "iteration": 8,
+      "vertices": 1224,
+      "triangles": 2318,
+      "pred_bound_max": 0.1750004768371582,
+      "cert_complete": false,
+      "candidate_triangles": 7,
+      "refinements": 7
+    },
+    {
+      "iteration": 9,
+      "vertices": 1240,
+      "triangles": 2350,
+      "pred_bound_max": 0.1750004768371582,
+      "cert_complete": true,
+      "candidate_triangles": 7,
+      "refinements": 0
+    }
+  ],
+  "stopped": "requirements met",
+  "mesh_audit": {
+    "area": "16",
+    "target_area": "16",
+    "area_ok": true,
+    "nonmanifold_edges": 0,
+    "boundary_edges": 128
+  }
+}

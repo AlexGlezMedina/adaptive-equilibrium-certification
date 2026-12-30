@@ -1,0 +1,110 @@
+{
+  "all_pass": true,
+  "runs": [
+    {
+      "run": "henon_joint",
+      "passed": true,
+      "measurements": 837,
+      "leaves": 301,
+      "tree_nodes": 401,
+      "fresh_stencils": 108,
+      "root_types": [
+        "saddle_positive",
+        "saddle_negative"
+      ],
+      "max_pred_radius": 0.1754090022417455,
+      "unresolved": 0,
+      "regularity_factor": "1",
+      "complete": true,
+      "prediction_ok": true
+    },
+    {
+      "run": "henon_joint_a2",
+      "passed": true,
+      "measurements": 1941,
+      "leaves": 352,
+      "tree_nodes": 469,
+      "fresh_stencils": 367,
+      "root_types": [
+        "saddle_positive",
+        "saddle_negative"
+      ],
+      "max_pred_radius": 0.1755782191252323,
+      "unresolved": 0,
+      "regularity_factor": "2",
+      "complete": true,
+      "prediction_ok": true
+    },
+    {
+      "run": "henon_joint_a4",
+      "passed": true,
+      "measurements": 3029,
+      "leaves": 1102,
+      "tree_nodes": 1469,
+      "fresh_stencils": 389,
+      "root_types": [
+        "saddle_positive",
+        "saddle_negative"
+      ],
+      "max_pred_radius": 0.1754090022417455,
+      "unresolved": 0,
+      "regularity_factor": "4",
+      "complete": true,
+      "prediction_ok": true
+    },
+    {
+      "run": "ikeda_joint",
+      "passed": true,
+      "measurements": 4209,
+      "leaves": 1042,
+      "tree_nodes": 1389,
+      "fresh_stencils": 704,
+      "root_types": [
+        "sink",
+        "saddle_positive",
+        "saddle_negative"
+      ],
+      "max_pred_radius": 0.2988585928950608,
+      "unresolved": 0,
+      "regularity_factor": "1",
+      "complete": true,
+      "prediction_ok": true
+    },
+    {
+      "run": "ikeda_joint_a2",
+      "passed": true,
+      "measurements": 7033,
+      "leaves": 1486,
+      "tree_nodes": 1981,
+      "fresh_stencils": 1262,
+      "root_types": [
+        "sink",
+        "saddle_positive",
+        "saddle_negative"
+      ],
+      "max_pred_radius": 0.2997190421911947,
+      "unresolved": 0,
+      "regularity_factor": "2",
+      "complete": true,
+      "prediction_ok": true
+    },
+    {
+      "run": "ikeda_joint_a4",
+      "passed": true,
+      "measurements": 11417,
+      "leaves": 3025,
+      "tree_nodes": 4033,
+      "fresh_stencils": 1845,
+      "root_types": [
+        "sink",
+        "saddle_positive",
+        "saddle_negative"
+      ],
+      "max_pred_radius": 0.2999713563676588,
+      "unresolved": 0,
+      "regularity_factor": "4",
+      "complete": true,
+      "prediction_ok": true
+    }
+  ]
+}
